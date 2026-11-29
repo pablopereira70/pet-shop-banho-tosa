@@ -1,0 +1,15 @@
+
+Thumbs.db
+desktop.ini
+.DS_Store
+
+
+.vscode/
+.idea/
+*.swp
+
+node_modules/
+npm-debug.log*
+
+
+out/
