@@ -20,6 +20,7 @@ O objetivo é oferecer uma interface simples e organizada para que o estabelecim
 | :---: | :---: | :---: |
 | Pablo Pereira | [![Github](https://img.shields.io/badge/pablopereira70-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pablopereira70) | [![LinkedIn](https://img.shields.io/badge/pablopereira70-0A66C2?style=flat-square)](https://www.linkedin.com/in/pablopereira70/) |
 | Pedro Sousa | [![Github](https://img.shields.io/badge/P3drosous4-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/P3drosous4) | [![LinkedIn](https://img.shields.io/badge/pedro--sous4-0A66C2?style=flat-square)](https://www.linkedin.com/in/pedro-sous4/) |
+| Christian Sousa | [![Github](https://img.shields.io/badge/Christian--Sousa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Christian-Sousa) | ----- |
 
 ## 📍 Funcionalidades
 
