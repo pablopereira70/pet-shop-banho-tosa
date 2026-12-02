@@ -1,0 +1,17 @@
+@startuml
+title SD01 — Autenticar no sistema (Fluxo Principal e Alternativo)
+
+actor Atendente
+participant "Sistema" as Sistema
+
+Atendente -> Sistema : Informar usuário e senha
+Sistema -> Sistema : Validar credenciais
+
+alt Credenciais válidas
+  Sistema -> Sistema : Marcar sessão como autenticada
+  Sistema --> Atendente : Exibir formulário de atendimento
+else Credenciais inválidas
+  Sistema --> Atendente : Exibir "Usuário ou senha inválidos"
+  Sistema --> Atendente : Manter tela de login
+end
+@enduml

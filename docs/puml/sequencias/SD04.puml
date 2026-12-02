@@ -1,0 +1,17 @@
+@startuml
+title UC04 — Emitir resumo do atendimento (Fluxo Principal e Alternativo)
+
+actor Atendente
+participant "Sistema" as UI
+participant "Atendimento" as Atendimento
+
+Atendente -> UI : Solicitar/visualizar resumo do atendimento
+
+alt Nenhum animal informado
+  UI --> Atendente : Bloquear emissão (pré-condição não atendida)
+else Ao menos 1 animal informado
+  UI -> Atendimento : resumo()
+  Atendimento --> UI : { tutor, animais, subtotal, desconto, total }
+  UI --> Atendente : Exibir resumo (subtotal, desconto e total em pt-BR)
+end
+@enduml

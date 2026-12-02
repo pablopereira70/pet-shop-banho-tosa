@@ -1,0 +1,18 @@
+@startuml
+title SD03 — Calcular desconto (Fluxo Principal e Alternativo)
+
+participant "Sistema" as UI
+participant "Atendimento" as Atendimento
+
+UI -> Atendimento : Informar lista/quantidade de animais
+
+alt Nenhum animal informado (quantidade == 0)
+  UI --> UI : Acusar erro e não permitir o cálculo
+else Ao menos 1 animal informado (quantidade >= 1)
+  Atendimento -> Atendimento : get subtotal()
+  Atendimento -> Atendimento : calcularDesconto()
+  Atendimento -> Atendimento : get desconto()
+  Atendimento -> Atendimento : get total()
+  Atendimento --> UI : subtotal, desconto e total recalculados
+end
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Atendente" as Atendente
+
+rectangle "Sistema Pet Shop" {
+usecase "UC01 — Autenticar no sistema" as UC01
+usecase "UC02 — Registrar atendimento" as UC02
+usecase "UC03 — Calcular desconto" as UC03
+usecase "UC04 — Emitir resumo do atendimento" as UC04
+}
+
+Atendente --> UC01
+Atendente --> UC02
+
+UC02 ..> UC03 : <<include>>
+UC02 ..> UC04 : <<include>>
+
+@enduml

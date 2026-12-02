@@ -1,0 +1,34 @@
+@startuml
+title SD02 — Registrar atendimento (Fluxo Principal e Alternativo)
+
+actor Atendente
+participant "Sistema" as UI
+participant "Tutor" as Tutor
+participant "Servico" as Servico
+participant "Animal" as Animal
+participant "Atendimento" as Atendimento
+
+Atendente -> UI : Informar nome e telefone do tutor
+create Tutor
+UI -> Tutor : new Tutor(nome, telefone)
+
+loop Para cada animal adicionado
+  Atendente -> UI : Informar nome, porte e serviço
+  UI -> Servico : getPreco(porte)
+  Servico --> UI : preço do porte
+  create Animal
+  UI -> Animal : new Animal(nome, porte, servico)
+  UI -> Animal : get preco()
+  Animal --> UI : preço calculado
+end
+
+Atendente -> UI : Confirmar registro do atendimento
+
+alt Campo obrigatório vazio
+  UI --> Atendente : Bloquear envio (validação de campo obrigatório)
+else Campos obrigatórios preenchidos
+  create Atendimento
+  UI -> Atendimento : new Atendimento(tutor, animais)
+  UI --> Atendente : Prosseguir com cálculo e resumo
+end
+@enduml

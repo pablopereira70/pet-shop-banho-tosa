@@ -1,0 +1,36 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Tutor {
+  + nome : String
+  + telefone : String
+}
+
+class Atendimento {
+  + tutor : Tutor
+  + animais : Animal[]
+  + getSubtotal() : Number
+  + calcularDesconto() : Number
+  + getDesconto() : Number
+  + getTotal() : Number
+  + resumo() : Object
+}
+
+class Animal {
+  + nome : String
+  + porte : String
+  + servico : Servico
+  + getPreco() : Number
+}
+
+class Servico {
+  + codigo : String
+  + nome : String
+  + precosPorPorte : Object
+  + getPreco(porte : String) : Number
+}
+
+Atendimento "1..*" -- "1" Tutor : associado
+Atendimento "1..*" o-- "1..*" Animal : agrega
+Animal "1..*" -- "1" Servico : relacionado
+@enduml
