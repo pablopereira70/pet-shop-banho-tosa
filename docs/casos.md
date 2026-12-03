@@ -25,15 +25,15 @@
 - **Fluxo principal:**
   1. O atendente informa o nome e o telefone do tutor.
   2. Adiciona um ou mais animais, informando nome, porte e serviço.
-  3. O sistema calcula o preço de cada animal conforme o porte.
+  3. O sistema **inclui** o caso de uso **UC03 (Calcular valor)** para calcular o preço de cada animal conforme o porte.
   4. O atendente confirma o registro.
-  5. O sistema exibe o resumo com subtotal, desconto e total.
+  5. O sistema **inclui** o caso de uso **UC04 (Emitir resumo)** para exibir o resumo com subtotal, desconto e total.
 - **Fluxo alternativo:** 
   1. campo obrigatório vazio → o navegador bloqueia o envio.
 
 ### UC03 — Calcular desconto
 
-- **Ator:** Sistema 
+- **Ator:** Nenhum (<<include>> UC02)
 - **pré condições :**
 
   O sistema deve atender as seguintes regras de desconto em relação a quantidade de animais:
@@ -56,7 +56,8 @@
 
 ### UC04 — Emitir resumo do atendimento
 
-- **Ator:** Atendente
+
+- **Ator:** Nenhum (<<include>> UC02)
 - **Pré-condição:** ao menos um animal informado
 - **Fluxo principal:**
   1. O sistema monta a lista de animais com serviço e preço.
