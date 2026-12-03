@@ -59,6 +59,9 @@
 - **Ator:** Atendente
 - **Pré-condição:** ao menos um animal informado
 - **Fluxo principal:**
-  1. O sistema monta a lista de animais com serviço e preço.
-  2. Exibe subtotal, desconto e total em reais (pt-BR).
+  1. Atendente preenche as informações sobre o atendimento
+  2. Sistema exibe subtotal, desconto e total em reais editáveis pel.
+  3. Atendente solicita ao sistema a emissão do resumo de atendimento
+
+  
 
